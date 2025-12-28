@@ -1,0 +1,481 @@
+{
+    "succ": true,
+    "ts": 1739860656302,
+    "data": [
+        {
+            "geneId": "SMTT00051",
+            "geneSymbol": "黄芪多糖",
+            "chromosome": null,
+            "geneName": "acetylcholinesterase (Cartwright blood group)",
+            "proteinName": "Acetylcholinesterase",
+            "compounds": [
+                {
+                    "molId": "SMIT08605",
+                    "moleculeName": "Diisopro-Penyl Methyl Vinyl Cyclohexane2",
+                    "pubchemCid": null,
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": "204.39",
+                    "obScore": "48.65864377",
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        },
+        {
+            "geneId": "SMTT00436",
+            "geneSymbol": "阿魏酸",
+            "chromosome": "8",
+            "geneName": "Carbonic Anhydrase 2",
+            "proteinName": "Carbonic Anhydrase 2",
+            "compounds": [
+                {
+                    "molId": "SMIT08605",
+                    "moleculeName": "Diisopro-Penyl Methyl Vinyl Cyclohexane2",
+                    "pubchemCid": null,
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": "204.39",
+                    "obScore": "48.65864377",
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        },
+        {
+            "geneId": "SMTT00637",
+            "geneSymbol": "枸杞多糖",
+            "chromosome": "1",
+            "geneName": "Cholinergic Receptor Muscarinic 3",
+            "proteinName": "Muscarinic Acetylcholine Receptor M3",
+            "compounds": [
+                {
+                    "molId": "SMIT08605",
+                    "moleculeName": "Diisopro-Penyl Methyl Vinyl Cyclohexane2",
+                    "pubchemCid": null,
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": "204.39",
+                    "obScore": "48.65864377",
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        },
+        {
+            "geneId": "SMTT00639",
+            "geneSymbol": "环烯醚萜苷（梓醇）",
+            "chromosome": "8",
+            "geneName": "Cholinergic Receptor Nicotinic Alpha 2 Subunit",
+            "proteinName": "Neuronal Acetylcholine Receptor Subunit Alpha-2",
+            "compounds": [
+                {
+                    "molId": "SMIT08605",
+                    "moleculeName": "Diisopro-Penyl Methyl Vinyl Cyclohexane2",
+                    "pubchemCid": null,
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": "204.39",
+                    "obScore": "48.65864377",
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        },
+        {
+            "geneId": "SMTT01320",
+            "geneSymbol": "绿原酸",
+            "chromosome": "5",
+            "geneName": "Gamma-aminobutyric Acid Type A Receptor Alpha1 Subunit",
+            "proteinName": "Gamma-aminobutyric Acid Receptor Subunit Alpha-1",
+            "compounds": [
+                {
+                    "molId": "SMIT08605",
+                    "moleculeName": "Diisopro-Penyl Methyl Vinyl Cyclohexane2",
+                    "pubchemCid": null,
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": "204.39",
+                    "obScore": "48.65864377",
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        },
+        {
+            "geneId": "SMTT02777",
+            "geneSymbol": "小檗碱",
+            "chromosome": null,
+            "geneName": "prostaglandin-endoperoxide synthase 2",
+            "proteinName": "Prostaglandin G/H Synthase 2",
+            "compounds": [
+                {
+                    "molId": "SMIT08605",
+                    "moleculeName": "Diisopro-Penyl Methyl Vinyl Cyclohexane2",
+                    "pubchemCid": null,
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": "204.39",
+                    "obScore": "48.65864377",
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        },
+        {
+            "geneId": "SMTT02969",
+            "geneSymbol": "靛玉红",
+            "chromosome": null,
+            "geneName": "retinoid X receptor alpha",
+            "proteinName": "Retinoic Acid Receptor RXR-alpha",
+            "compounds": [
+                {
+                    "molId": "SMIT08605",
+                    "moleculeName": "Diisopro-Penyl Methyl Vinyl Cyclohexane2",
+                    "pubchemCid": null,
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": "204.39",
+                    "obScore": "48.65864377",
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        },
+        {
+            "geneId": "SMTT05536",
+            "geneSymbol": "黄芩苷",
+            "chromosome": null,
+            "geneName": "cholinergic receptor muscarinic 2",
+            "proteinName": null,
+            "compounds": [
+                {
+                    "molId": "SMIT08605",
+                    "moleculeName": "Diisopro-Penyl Methyl Vinyl Cyclohexane2",
+                    "pubchemCid": null,
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": "204.39",
+                    "obScore": "48.65864377",
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        },
+        {
+            "geneId": "SMTT06129",
+            "geneSymbol": "川芎嗪",
+            "chromosome": null,
+            "geneName": "dipeptidyl peptidase 4",
+            "proteinName": null,
+            "compounds": [
+                {
+                    "molId": "SMIT08605",
+                    "moleculeName": "Diisopro-Penyl Methyl Vinyl Cyclohexane2",
+                    "pubchemCid": null,
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": "204.39",
+                    "obScore": "48.65864377",
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        },
+        {
+            "geneId": "SMTT03300",
+            "geneSymbol": "丹参酮",
+            "chromosome": "20",
+            "geneName": "SRC Proto-oncogene, Non-receptor Tyrosine Kinase",
+            "proteinName": "Proto-oncogene Tyrosine-protein Kinase Src",
+            "compounds": [
+                {
+                    "molId": "SMIT17023",
+                    "moleculeName": "Oxalicacid",
+                    "pubchemCid": "971",
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": null,
+                    "obScore": null,
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        },
+        {
+            "geneId": "SMTT03302",
+            "geneSymbol": "茯苓多糖",
+            "chromosome": "24",
+            "geneName": "SRC Proto-oncogene, Non-receptor Tyrosine Kinase",
+            "proteinName": "Proto-oncogene Tyrosine-protein Kinase Src",
+            "compounds": [
+                {
+                    "molId": "SMIT17023",
+                    "moleculeName": "Oxalicacid",
+                    "pubchemCid": "971",
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": null,
+                    "obScore": null,
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        }, {
+            "geneId": "SMTT03305",
+            "geneSymbol": "甘草酸",
+            "chromosome": "20",
+            "geneName": "SRC Proto-oncogene, Non-receptor Tyrosine Kinase",
+            "proteinName": "Proto-oncogene Tyrosine-protein Kinase Src",
+            "compounds": [
+                {
+                    "molId": "SMIT17023",
+                    "moleculeName": "Oxalicacid",
+                    "pubchemCid": "971",
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": null,
+                    "obScore": null,
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        }, {
+            "geneId": "SMTT03311",
+            "geneSymbol": "芍药苷",
+            "chromosome": "20",
+            "geneName": "SRC Proto-oncogene, Non-receptor Tyrosine Kinase",
+            "proteinName": "Proto-oncogene Tyrosine-protein Kinase Src",
+            "compounds": [
+                {
+                    "molId": "SMIT17023",
+                    "moleculeName": "Oxalicacid",
+                    "pubchemCid": "971",
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": null,
+                    "obScore": null,
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        },{
+            "geneId": "SMTT02311",
+            "geneSymbol": "木犀草苷",
+            "chromosome": "20",
+            "geneName": "SRC Proto-oncogene, Non-receptor Tyrosine Kinase",
+            "proteinName": "Proto-oncogene Tyrosine-protein Kinase Src",
+            "compounds": [
+                {
+                    "molId": "SMIT17023",
+                    "moleculeName": "Oxalicacid",
+                    "pubchemCid": "971",
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": null,
+                    "obScore": null,
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        },{
+            "geneId": "SMTT02711",
+            "geneSymbol": "挥发油",
+            "chromosome": "20",
+            "geneName": "SRC Proto-oncogene, Non-receptor Tyrosine Kinase",
+            "proteinName": "Proto-oncogene Tyrosine-protein Kinase Src",
+            "compounds": [
+                {
+                    "molId": "SMIT17023",
+                    "moleculeName": "Oxalicacid",
+                    "pubchemCid": "971",
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": null,
+                    "obScore": null,
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        },{
+            "geneId": "SMTT02571",
+            "geneSymbol": "巴马汀",
+            "chromosome": "20",
+            "geneName": "SRC Proto-oncogene, Non-receptor Tyrosine Kinase",
+            "proteinName": "Proto-oncogene Tyrosine-protein Kinase Src",
+            "compounds": [
+                {
+                    "molId": "SMIT17023",
+                    "moleculeName": "Oxalicacid",
+                    "pubchemCid": "971",
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": null,
+                    "obScore": null,
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        },{
+            "geneId": "SMTT02431",
+            "geneSymbol": "汉黄芩苷",
+            "chromosome": "20",
+            "geneName": "SRC Proto-oncogene, Non-receptor Tyrosine Kinase",
+            "proteinName": "Proto-oncogene Tyrosine-protein Kinase Src",
+            "compounds": [
+                {
+                    "molId": "SMIT17023",
+                    "moleculeName": "Oxalicacid",
+                    "pubchemCid": "971",
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": null,
+                    "obScore": null,
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        },{
+            "geneId": "SMTT02631",
+            "geneSymbol": "蒲公英甾醇",
+            "chromosome": "20",
+            "geneName": "SRC Proto-oncogene, Non-receptor Tyrosine Kinase",
+            "proteinName": "Proto-oncogene Tyrosine-protein Kinase Src",
+            "compounds": [
+                {
+                    "molId": "SMIT17023",
+                    "moleculeName": "Oxalicacid",
+                    "pubchemCid": "971",
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": null,
+                    "obScore": null,
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        },{
+            "geneId": "SMTT02241",
+            "geneSymbol": "丹酚酸",
+            "chromosome": "20",
+            "geneName": "SRC Proto-oncogene, Non-receptor Tyrosine Kinase",
+            "proteinName": "Proto-oncogene Tyrosine-protein Kinase Src",
+            "compounds": [
+                {
+                    "molId": "SMIT17023",
+                    "moleculeName": "Oxalicacid",
+                    "pubchemCid": "971",
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": null,
+                    "obScore": null,
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        },{
+            "geneId": "SMTT02131",
+            "geneSymbol": "菊苣酸",
+            "chromosome": "20",
+            "geneName": "SRC Proto-oncogene, Non-receptor Tyrosine Kinase",
+            "proteinName": "Proto-oncogene Tyrosine-protein Kinase Src",
+            "compounds": [
+                {
+                    "molId": "SMIT17023",
+                    "moleculeName": "Oxalicacid",
+                    "pubchemCid": "971",
+                    "moleculeStructure": null,
+                    "moleculeFormula": null,
+                    "moleculeWeight": null,
+                    "obScore": null,
+                    "casId": null,
+                    "tcmidId": null,
+                    "tcmspId": null,
+                    "type": "Other ingredients",
+                    "linkIngredientId": null,
+                    "source": null
+                }
+            ]
+        }
+
+    ],
+
+    "code": "0",
+    "msg": null
+}

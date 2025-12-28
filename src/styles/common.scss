@@ -1,0 +1,72 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, "Microsoft YaHei";
+}
+
+.is-vertical {
+  flex-direction: column;
+}
+
+::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-button {
+  display: none;
+}
+
+::-webkit-scrollbar-thumb {
+  width: 8px;
+  min-height: 15px;
+  background: rgba(50,50,50,0.3) !important;
+  -webkit-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+  border-radius: 2px;
+}
+
+.divider {
+  height: vh(15);
+}
+
+.square {
+  width: 20px;
+  height: 20px;
+}
+
+.divide {
+  margin: 5px 10px;
+  border: 1px solid #EBEEF5;
+  height: 0;
+}
+
+.svg-container {
+  display: inline-block;
+  position: relative;
+  width: 100%;
+  // padding-bottom: 100%;
+  height: 100%;
+  // vertical-align: top;
+  overflow: hidden;
+}
+
+.svg-content-responsive {
+  display: inline-block;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.chart-title {
+  top: 5px;
+  left: 5px;
+  font-weight: bolder;
+}
+
+.ab-inline {
+  position: absolute;
+  display: inline-block;
+}

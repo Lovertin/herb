@@ -1,0 +1,22 @@
+class GridSetInteraction {
+  // Set render settings
+  SET_FILL = "white";
+  SET_FILL_OPACITY = "1";
+  SET_STROKE = "black";
+  USER_SET_STROKE = "blue";
+  SET_STROKE_OPACITY = "1";
+  SET_STROKE_WIDTH = "0.8px";
+  // Element
+  ELEMENT_STROKE_COLOR = "gray";
+  ELEMENT_STROKE_WIDTH = "0.7px";
+  ELEMENT_STROKE_OPACITY = 0.5;
+  ELEMENT_DEFAULT_FILL = "gray";
+  ELEMENT_FILL_OPACITY = 0.7;
+
+  FIXED_ELEMENT_STROKE_COLOR = "blue";
+  HIGHLIGHTED_ELEMENT_STROKE_WIDTH = "1px";
+  HIGHLIGHTED_ELEMENT_STROKE_COLOR = "red";
+
+  FIXED_ELEMENT_BY_CONNET_STROKE_COLOR = "green";
+
+}

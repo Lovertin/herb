@@ -1,0 +1,14 @@
+@use "sass:math";
+
+
+$designWidth: 1920;
+
+$designHeight: 1080;
+
+@function vw($px) {
+  @return $px / $designWidth * 100vw;
+}
+
+@function vh($px) {
+  @return $px / $designHeight * 100vh;
+}
